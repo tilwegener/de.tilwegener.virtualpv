@@ -6,5 +6,9 @@
   "1.0.1": {
     "en": "Update the app artwork.",
     "de": "Die App-Bilder wurden aktualisiert."
+  },
+  "1.0.2": {
+    "en": "Prepared for renewed Homey App Store review. No functional changes.",
+    "de": "Für die erneute Homey App-Store-Prüfung vorbereitet. Keine funktionalen Änderungen."
   }
 }
